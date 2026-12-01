@@ -2,7 +2,7 @@
 
 ## 🚀 Overview
 
-This project is a simple and user-friendly web form designed to collect user information in a structured way. It helps in understanding how form handling works in web development and improves frontend development skills.
+This project is a simple and user-friendly web form designed to collect user information in a structured way. It helps in understanding how form handling works in web development and improves `frontend development` skills.
 
 ---
 
@@ -53,7 +53,7 @@ User_data/
 ## 🔮 Future Improvements
 
 * Form validation using JavaScript
-* Backend integration (Node.js / PHP / etc.)
+* Backend integration (`Node.js` / PHP / etc.)
 * Store data in a database
 * Better UI/UX design
 
@@ -61,7 +61,7 @@ User_data/
 
 ## ⚠️ Note
 
-This project is for learning purposes only. Sensitive information like passwords should be handled securely in real-world applications.
+This project is for learning purposes only. Sensitive `information` like passwords should be handled securely in real-world applications.
 
 ---
 
@@ -73,7 +73,7 @@ This project is for learning purposes only. Sensitive information like passwords
 
 ## 🤝 Contributing
 
-Contributions are welcome! Feel free to fork this repository and submit a pull request.
+Contributions are welcome! Feel free to fork this `repository` and submit a pull request.
 
 ---
 
